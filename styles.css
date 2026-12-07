@@ -1,0 +1,1601 @@
+/* Add CSS styles for your web site here and use them in index.html. */
+
+
+
+
+
+
+/* Variables */
+:root {
+   /* Light Mode */
+   --bg-color:  #fff8e6;
+   --text-color: #512F0C;
+   --buttons-color: #D96B72;
+   --button-text-color: #FFFFFF;
+
+
+
+
+   /* Dark Mode */
+   --bg-color-dark-mode: #55410e;
+   --text-color-dark-mode: #f7dbbf;
+
+
+   /* Accent Colors */
+   --accent-color-light-details: #F8DBC7;
+   --accent-color-medium-details: #D96B72;
+   }
+
+
+* {
+   border: 0;
+   margin: 0;
+   padding: 0;
+   box-sizing: border-box;
+}
+
+
+/*Font Face Rules*/
+@font-face {
+   font-family: 'TenorSans';
+   src: url(fonts/TenorSans-Regular.ttf);
+}
+
+@font-face {
+   font-family: 'Reenie Beanie';
+   src: url(fonts/ReenieBeanie-Regular.ttf);
+}
+
+
+html {
+   background-color: var(--bg-color);
+}
+
+
+h1 {
+   color: var(--text-color);
+   font-family: 'TenorSans', sans-serif;
+}
+
+
+h2 {
+   color: var(--text-color);
+   font-weight: normal;
+   font-family: 'TenorSans', sans-serif;
+   font-size: 32px;
+}
+
+
+h3 {
+   color: var(--text-color);
+   font-family: 'TenorSans', sans-serif;
+}
+
+
+button {
+   color: var(--button-text-color);
+   background-color: var(--buttons-color);
+   font-family: 'TenorSans';
+}
+
+
+header {
+   border-bottom: #55410e;
+   border-bottom: 1px solid #512F0C;
+}
+
+
+nav {
+   display: flex;
+   font-family: 'TenorSans', sans-serif;
+   text-transform: uppercase ;
+   font-weight: 300;
+   padding-right: 45px;
+   padding-left: 45px;
+   padding-bottom: 5px;
+   padding-top: 5px;
+   justify-content: space-between;
+   align-items: center;
+   font-size: 25px;
+}
+
+
+
+ul {
+   display: flex;
+   flex-direction: row;
+   justify-content: flex-end;
+}
+
+
+ul li {
+   list-style-type: none;
+   text-transform: uppercase ;
+   padding: 10px;
+   margin-left: 20px;
+}
+
+
+/* .link-nav {
+
+
+} */
+
+
+a {
+   color: var(--text-color);
+   text-decoration: none;
+}
+
+
+a:active {
+   color: var(--button-text-color);
+}
+
+
+a:visited {
+   color: var(--text-color);
+}
+
+
+a:hover {
+   background-color: var(--buttons-color) ;
+   color: var(--button-text-color);
+}
+
+
+/* Introduction section */
+
+.intro {
+   display: flex;
+   justify-content: space-between;
+   align-items: center;
+   padding: 40px 0;
+   border-bottom: 1px solid #512F0C;
+}
+
+/* Green plant - left side */
+
+.green-plant {
+   width: 18% !important;
+   height: auto;
+   transform: rotate(30deg);
+   position: relative;
+   left: -40px;
+   top: 130px;
+}
+
+/* Content in the middle */
+
+/* "THE PASTRY PICNIC" */
+
+#title {
+   text-align: center;
+}
+
+#title h2  {
+   font-size: 55px;
+   font-weight: normal;
+   text-transform: uppercase;
+   letter-spacing: 5px;
+   margin-top: 20px;
+   font-family: 'TenorSans', sans-serif;
+   color: var(--text-color);
+
+}
+
+#title h1 {
+   font-size: 75px;
+   font-weight: normal;
+   text-transform: uppercase;
+   letter-spacing: 5px;
+   margin: 5px 0 0;
+   font-family: 'TenorSans', sans-serif;
+   color: var(--text-color);
+
+}
+
+.intro-content {
+   text-align: center;
+   width: 50%;
+}
+
+/* "A WOMEN ONLY GATHERING" */
+
+.intro-content h3 {
+   font-size: 35px;
+   font-weight: normal;
+   text-transform: uppercase;
+   letter-spacing: 4px;
+   margin-bottom: 30px;
+   font-family: 'TenorSans', sans-serif;
+   color: var(--text-color);
+}
+
+
+
+/* "A sweet afternoon..." */
+
+.intro-content p {
+   font-size: 25px;
+   letter-spacing: 3px;
+   margin-top: 15px;
+   margin-bottom: 30px;
+   font-family: 'TenorSans', sans-serif;
+   color: var(--text-color);
+}
+
+/* RSVP button */
+
+.header-button {
+   font-size: 40px;
+   letter-spacing: 3px;
+   padding: 15px 35px;
+   border: none;
+   border-radius: 15px;
+   margin-top: 30px;
+}
+
+/* Brown plant - right side */
+
+.brown-plant {
+   width: 18% !important;
+   height: auto;
+   transform: rotate(-130deg);
+   position: relative;
+   right: -30px;
+   top: -110px;
+}
+
+
+
+/* Two pictures division */
+
+.two-pictures {
+   display: flex;
+   padding-top: 20px;
+}
+
+.two-pictures img {
+   width: 50%;
+}
+
+.sweets-image {
+
+   width: 100%;
+   height: 950px;
+   object-fit: cover;
+   object-position: center 25%;
+   display: block;
+}
+
+
+
+/* WHAT TO EXPECT SECTION */
+
+.expect-section {
+   text-align: center;
+   padding: 50px 40px;
+
+}
+
+/* "What to expect - title" */
+
+.expect-section h2 {
+   font-size: 50px;
+   font-weight: normal;
+   text-transform: uppercase;
+   letter-spacing: 3px;
+   margin-top: 0;
+   margin-bottom: 30px;
+   font-family: 'TenorSans', sans-serif;
+   color: var(--text-color);
+}
+
+hr {
+   width: 15%;
+   border-bottom: 2px solid #512F0C;
+   margin: auto;
+
+}
+
+/* Container that holds the four items */
+
+.expect-items {
+   display: flex;
+   justify-content: space-around;
+   align-items: flex-start;
+   gap: 30px;
+}
+
+/* Each individual item */
+.food,
+.drinks,
+.decoration,
+.guests {
+    width: 22%;
+    text-align: center;
+}
+
+/* Images */
+.expect-items img {
+    width: 80%;
+    height: auto;
+    margin-top: 25px;
+}
+
+/* Titles under the images */
+
+.expect-items h3 {
+    font-size: 40px;
+    font-weight: normal;
+    text-transform: uppercase;
+    line-height: 1.1;
+    margin-top: 20px;
+    margin-bottom: 15px;
+   font-family: 'TenorSans', sans-serif;
+   color: var(--text-color);
+}
+
+/* Descriptions */
+
+.expect-items p {
+    font-size: 25px;
+    font-weight: normal;
+    letter-spacing: 2px;
+    line-height: 1.3;
+    margin: 0 auto;
+    max-width: 370px;
+    font-family: 'TenorSans', sans-serif;
+    padding-top: 10px;
+    color: var(--text-color);
+}
+
+
+
+
+/* Pink marker section */
+
+.pink-marker-section {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    position: relative;
+
+    height: 600px;
+    overflow: hidden;
+    padding: auto 50px;
+    margin-top: 50px;
+    margin-bottom: 50px;
+}
+
+
+/* Plant on the left */
+
+#middle-plant {
+    width: 25%;
+    height: auto;
+
+    position: relative;
+    left: 60px;
+    transform: rotate(90deg);
+    margin-bottom: 150px;
+}
+
+
+/* Container for marker + text */
+
+.marker-container {
+    position: relative;
+    width: 30%;
+    margin-right: 80px;
+    transform: rotate(-8deg);
+    right: 360px;
+}
+
+
+/* Pink marker image */
+
+#pink-marker {
+    width: 100%;
+    height: auto;
+    display: block;
+    transform: rotate(90deg);
+    opacity: 0.7;
+}
+
+
+/* Text over the pink marker */
+
+#pink-marker-break {
+    position: absolute;
+
+    top: 50%;
+    left: 50%;
+
+    transform: translate(-50%, -50%);
+
+    color: white;
+    font-size: 3vw;
+    font-weight: normal;
+    letter-spacing: 6px;
+    line-height: 1;
+
+    width: 100%;
+    text-align: center;
+    font-family: 'reenie beanie', cursive;
+}
+
+
+
+
+
+
+
+
+
+
+
+
+/* EVENT DETAILS SECTION */
+
+.details-section {
+   text-align: center;
+   padding: 50px 40px;
+}
+
+/* "Event details - title" */
+
+.details-section > h2 {
+   font-size: 50px;
+   font-weight: normal;
+   text-transform: uppercase;
+   letter-spacing: 3px;
+   margin-top: 0;
+   margin-bottom: 40px;
+   font-family: 'TenorSans', sans-serif;
+   color: var(--text-color);
+}
+
+
+/* Container that holds the details + pink flower */
+
+.details-flower {
+   display: flex;
+   justify-content: space-around;
+   align-items: flex-start;
+   gap: 30px;
+   margin-top: 50px;
+   position: relative;
+}
+
+/* Container that holds the four details */
+
+.details-items {
+    display: flex;
+    justify-content:left;
+    align-items:flex-start;
+    gap: 30px;
+    margin-top: 50px;
+    width: 80%;
+    flex-shrink: 0;
+}
+
+
+
+/* Each individual item */
+.date,
+.location,
+.time,
+.details-who {
+    width: 23%;
+    flex-shrink: 0;
+    text-align: center;
+}
+
+/* Images */
+.details-items img {
+    width: 55%;
+    height: auto;
+    margin-bottom: 25px;
+}
+
+#pink-long-flower {
+    width: 18%;
+    height: auto;
+    position: absolute;
+    right: -40px;
+    bottom: -60px;
+}
+
+/* Titles under the images */
+
+.details-items h3 {
+    font-size: 30px;
+    font-weight: normal;
+    text-transform: uppercase;
+    line-height: 1.1;
+    margin-top: 20px;
+    margin-bottom: 15px;
+    font-family: 'TenorSans', sans-serif;
+    color: var(--text-color);
+}
+
+/* Descriptions */
+
+.details-items p {
+    font-size: 25px;
+    font-weight: normal;
+    letter-spacing: 2px;
+    line-height: 1.3;
+    margin: 0 auto;
+    max-width: 280px;
+    font-family: 'TenorSans', sans-serif;
+    color: var(--text-color);
+}
+
+
+
+
+/*  WHAT TO BRING SECTION */
+
+.bring-section {
+   display: flex;
+   padding: 10px;
+   height: 650px;
+}
+
+/* Left side */
+
+.what-to-bring {
+   width: 50%;
+   background-color: var(--accent-color-light-details);
+   text-align: center;
+   padding: 30px;
+   margin: 15px;
+}
+
+/* "WHAT TO BRING" title */
+
+.what-to-bring h2 {
+   font-size: 36px;
+   font-weight: normal;
+   text-transform: uppercase;
+   letter-spacing: 4px;
+   margin-bottom: 50px;
+}
+
+/* Croissant image */
+
+.what-to-bring img {
+   width: 150px;
+   height: auto;
+   margin-bottom: 35px;
+}
+
+/* "ONE PASTRY TO SHARE" */
+
+.what-to-bring h3 {
+   font-size: 30px;
+   font-weight: normal;
+   letter-spacing: 2px;
+   margin-bottom: 20px;
+}
+
+/* Description */
+
+.what-to-bring p {
+   font-size: 25px;
+   letter-spacing: 3px;
+   line-height: 1.3;
+
+}
+
+/* Right side - picnic image */
+
+.setup-img {
+   width: 50%;
+   object-fit: cover;
+   height: 100%;
+    object-position: center 35%;
+}
+
+/* PINK DIVISION
+"GOOD MOMENTS, BETTER TOGETHER"*/
+
+.pink-division {
+   background-color: var(--accent-color-medium-details);
+   text-align: center;
+
+    /* Same 10px space on the sides as the section above */
+   margin: 0 10px;
+
+    /* Space inside the pink bar */
+   padding: 25px;
+}
+
+/* Text inside the pink division */
+
+.pink-division h2 {
+   color: white;
+   font-size: 30px;
+   font-weight: normal;
+   text-transform: uppercase;
+   letter-spacing: 1px;
+}
+
+
+/* FEED OF PICTURES SECTION */
+.pictures-feed {
+   display: flex;
+   flex-direction: row;
+   width: 100%;
+   height: auto;
+}
+
+.pictures-feed img {
+   width: 25%;
+   height: auto;
+   object-fit: cover;
+}
+
+
+
+
+
+
+
+/*  RSVP SECTION */
+
+.rsvp {
+   text-align: center;
+   padding: 50px 40px;
+}
+
+.rsvp-content{
+   display: flex;
+   justify-content: space-between;
+   align-items: center;
+   gap: 50px;
+}
+/* RSVP text */
+
+.rsvp h3 {
+    font-size: 24px;
+    font-weight: normal;
+    text-transform: uppercase;
+    line-height: 1.1;
+    margin-top: 20px;
+    margin-bottom: 15px;
+}
+
+.rsvp-items p {
+    font-size: 40px;
+    font-weight: normal;
+    letter-spacing: 2px;
+    line-height: 1.3;
+    margin: 0 auto;
+    margin-top: 20px;
+    min-width: 330px;
+    font-family: 'Reenie Beanie', cursive;
+    transform: rotate(-9deg);
+}
+
+#rsvp-message {
+    font-family: 'TenorSans', sans-serif;
+    font-size: 20px;
+    transform: rotate(0deg);
+}
+
+/* Container that holds the images + text */
+
+.rsvp-items {
+   display: flex;
+   justify-content:space-between;
+   align-items: flex-start;
+   gap: 30px;
+}
+
+.error {
+    border-style: solid;
+    border-width: 2px;
+    border-color: red;
+    background-color: pink;
+}
+
+
+.revealable {
+  --reveal-distance: 150px; /* CSS Variable */
+
+  scroll-margin-top: var(--reveal-distance);
+  opacity: 0;
+  transition: all 2s ease;
+  position: relative;
+  transform: translateY(var(--reveal-distance));
+}
+
+.active {
+  scroll-margin-top: 0;
+  transform: translateY(0);
+  opacity: 1;
+}
+
+
+/* Images */
+.bottom-1 {
+    width: 22%;
+    height: auto;
+    transform: rotate(90deg);
+}
+
+.bottom-2 {
+    width: 22%;
+    height: auto;
+    transform: rotate(-90deg);
+}
+
+.heart-icon {
+    width: 55%;
+    height: auto;
+    transform: rotate(5deg);
+    margin-top: 30px;
+}
+
+/* RSVP form */
+
+#rsvp-button {
+   font-size: 26px;
+   letter-spacing: 3px;
+   padding: 15px 35px;
+   border: none;
+   margin: 25px auto;
+}
+
+.form-container {
+   display: flex;
+   flex-direction: column;
+   align-items: center;
+   background-color: var(--accent-color-light-details);
+   padding: 15px;
+   height: auto;
+}
+
+#rsvp-form {
+   display: flex;
+   flex-direction: column;
+   align-items: center;
+}
+
+
+#rsvp-form label {
+   font-family: 'TenorSans', sans-serif;
+   color: var(--text-color);
+   margin-bottom: 5px;
+   margin-top: 15px;
+   font-size: 25px;
+}
+
+#rsvp-form input {
+   width: 300px;
+   max-width: 100%;
+   padding: 10px 12px;
+   box-sizing: border-box;
+}
+
+
+
+
+/*  FOOTER SECTION */
+.footer {
+   display: flex;
+   justify-content: space-between;
+}
+
+.footer h4 {
+   font-size: 24px;
+    font-weight: normal;
+    text-transform: uppercase;
+    line-height: 1.1;
+    margin-top: 20px;
+    margin-bottom: 15px;
+    padding-left: 45px;
+}
+
+.social-icons {
+   display: flex;
+   justify-content: flex-end;
+   width: 50px;
+   height: auto;
+}
+
+.footer img {
+   width: 45px;
+   height: auto;
+   margin-right: 45px;
+   margin-top: 20px;
+   margin-bottom: 20px;
+}
+
+
+
+
+
+
+
+
+
+/* ======= MEDIA QUERIES ======= */
+/* MOBILE DEVICES */
+@media (max-width: 767px) {
+
+   /* Changes the intro layout to stack the mobile sections vertically */
+
+   .intro {
+      /* flex-direction: column; */
+      padding-top: 5px;
+      padding-bottom: 5px;
+      position: relative;
+   }
+
+   /* Hides the two original images on mobile */
+
+   .two-pictures {
+      display: none;
+   }
+
+   /* FIRST IMAGE - picnic */
+
+   
+   .empty::before {
+      content: "";
+      display: block;
+      width: 100%;
+      height: 240px;
+      flex-shrink: 0;
+      background-image: url("img/hero-image.png");
+      background-size: cover;
+      background-position: center;
+      background-repeat: no-repeat;
+   } 
+
+   /* SECOND IMAGE - pastries */
+
+   .empty::after {
+      content: "";
+      display: block;
+      width: 100%;
+      height: 240px;
+      flex-shrink: 0;
+      background-image: url("img/sweets.png");
+      background-size: cover;
+      background-position: center;
+      background-repeat: no-repeat;
+   }
+
+
+
+   /* ================= WHAT TO EXPECT - MOBILE ==================== */
+
+.expect-section {
+   padding: 30px 20px;
+}
+
+
+/* Section title */
+
+.expect-section h2 {
+   font-size: 32px;
+   letter-spacing: 2px;
+   margin-bottom: 15px;
+}
+
+
+/* Line under the title */
+
+.expect-section hr {
+   width: 35%;
+   margin-bottom: 20px;
+}
+
+
+/* Container that holds the four items */
+
+.expect-items {
+   display: flex;
+   flex-direction: row; 
+   flex-wrap: wrap; /* Allows the items to move to a second row */
+   justify-content: space-between;
+   align-items: flex-start;
+   gap: 25px 0;
+}
+
+
+/* Each individual item */
+
+.food,
+.drinks,
+.decoration,
+.guests {
+   width: 48%; /* Two items per row */
+   text-align: center;
+}
+
+
+/* Images */
+
+.expect-items img {
+   width: 65%;
+   height: auto;
+   margin-top: 10px;
+}
+
+
+/* Titles under the images */
+
+.expect-items h3 {
+   font-size: 18px;
+   letter-spacing: 1px;
+   line-height: 1.1;
+   margin-top: 10px;
+   margin-bottom: 8px;
+}
+
+
+/* Descriptions */
+
+.expect-items p {
+   font-size: 14px;
+   letter-spacing: 1px;
+   line-height: 1.2;
+   padding-top: 0;
+   max-width: 95%;
+}
+
+
+
+
+/* =================== EVENT DETAILS - MOBILE =================== */
+
+.details-section {
+   padding: 30px 20px;
+}
+
+
+/* "EVENT DETAILS" title */
+
+.details-section > h2 {
+   font-size: 32px;
+   letter-spacing: 2px;
+   margin-bottom: 15px;
+}
+
+
+/* Line under "EVENT DETAILS" */
+
+.details-section hr {
+   width: 35%;
+   margin-bottom: 30px;
+}
+
+
+/* Container that holds the details and flower */
+
+.details-flower {
+   position: relative;
+   display: block;
+   margin-top: 0;
+}
+
+
+/* Container that holds the four details */
+
+.details-items {
+   display: flex;
+   flex-direction: column;
+   align-items: flex-start;
+   gap: 30px;
+
+   width: 75%;
+   margin-top: 0;
+}
+
+
+/* Each individual detail */
+
+.date,
+.location,
+.time,
+.details-who {
+   width: 100%;
+
+   display: grid;
+   grid-template-columns: 25% 75%;
+   grid-template-rows: auto auto;
+
+   text-align: left;
+   align-items: center;
+}
+
+
+/* Detail icons */
+
+.details-items img {
+   width: 70%;
+   height: auto;
+
+   grid-column: 1;
+   grid-row: 1 / 3;
+
+   margin: 0 auto;
+}
+
+
+/* Detail titles */
+
+.details-items h3 {
+   grid-column: 2;
+   grid-row: 1;
+
+   font-size: 22px;
+   letter-spacing: 1px;
+   line-height: 1.1;
+
+   margin: 0 0 5px 0;
+}
+
+
+/* Detail descriptions */
+
+.details-items p {
+   grid-column: 2;
+   grid-row: 2;
+
+   font-size: 16px;
+   letter-spacing: 1px;
+   line-height: 1.3;
+
+   margin: 0;
+   max-width: 100%;
+}
+
+
+/* Decorative flower */
+
+#pink-long-flower {
+   position: absolute;
+
+   width: 35%;
+   height: auto;
+
+   right: -20px;
+   bottom: -30px;
+}
+
+
+
+
+/* ====================== WHAT TO BRING - MOBILE ====================== */
+
+/* Puts the card and picnic image one below the other */
+
+.bring-section {
+   flex-direction: column;
+   padding: 0px;
+   height: auto;
+   overflow: visible;
+}
+
+
+/* What to Bring card */
+
+.what-to-bring {
+   width: auto;
+   margin: 15px;
+   padding: 25px;
+}
+
+
+/* "WHAT TO BRING" title */
+
+.what-to-bring h2 {
+   font-size: 28px;
+   letter-spacing: 2px;
+   margin-bottom: 25px;
+}
+
+
+/* Croissant image */
+
+.what-to-bring img {
+   width: 25%;
+   height: auto;
+   margin-bottom: 20px;
+}
+
+
+/* "ONE PASTRY TO SHARE" */
+
+.what-to-bring h3 {
+   font-size: 18px;
+   letter-spacing: 1px;
+   margin-bottom: 12px;
+}
+
+
+/* Description */
+
+.what-to-bring p {
+   font-size: 14px;
+   letter-spacing: 1px;
+   line-height: 1.3;
+}
+
+
+/* Picnic image */
+
+.setup-img {
+   display: block;
+   width: 100%;
+   height: 450px;
+   object-fit: cover;
+   object-position: center;
+   flex-shrink: 0;
+}
+
+
+
+/* ===================== PINK DIVISION - MOBILE ===================== */
+
+.pink-division {
+   margin-top: 5px;
+   margin-bottom: 5px;
+   margin-left: 0px;
+   margin-right: 0px;
+}
+
+
+/* ====================== PICTURES FEED - MOBILE ====================== */
+
+.pictures-feed {
+   width: 100%;
+   display: flex;
+   flex-direction: row;
+   flex-wrap: wrap;
+}
+
+
+/* First image - drinks */
+
+.pictures-feed img:nth-child(1) {
+   width: 54%;
+
+   /* Vertical space between the images */
+   border-right: 6px solid var(--bg-color);
+
+   /* Horizontal space between the rows */
+   border-bottom: 6px solid var(--bg-color);
+}
+
+
+/* Second image - sharing */
+
+.pictures-feed img:nth-child(2) {
+   width: 46%;
+
+   /* Horizontal space between the rows */
+   border-bottom: 6px solid var(--bg-color);
+}
+
+
+/* Third image - pastries */
+
+.pictures-feed img:nth-child(3) {
+   width: 46%;
+   
+   /* Vertical space between the images */
+   border-right: 6px solid var(--bg-color);
+}
+
+
+/* Fourth image - eggs */
+
+.pictures-feed img:nth-child(4) {
+   width: 54%;
+}
+
+
+/* All feed images */
+
+.pictures-feed img {
+   height: 220px;
+   object-fit: cover;
+}
+
+
+
+
+   /* ============= TYPOGRAPHY FROM OTHER PARTS ================ */
+
+
+   /* ---------- NAVIGATION ---------- */
+
+   nav {
+      font-size: 16px;
+   }
+
+   nav h2 {
+      font-size: 20px;
+   }
+
+
+   /* ---------- INTRO SECTION ---------- */
+
+   /* "A WOMEN ONLY GATHERING" */
+   .intro-content h3 {
+      font-size: 16px;
+      letter-spacing: 2px;
+      line-height: 1.2;
+   }
+
+   /* "THE" */
+   #title h2 {
+      font-size: 28px;
+      letter-spacing: 2px;
+   }
+
+   /* "PASTRY PICNIC" */
+   #title h1 {
+      font-size: 38px;
+      letter-spacing: 2px;
+      line-height: 1.1;
+   }
+
+   /* "A sweet afternoon of pastries..." */
+   .intro-content p {
+      font-size: 16px;
+      letter-spacing: 1px;
+      line-height: 1.3;
+   }
+
+   /* RSVP button */
+   .header-button {
+      font-size: 22px;
+      letter-spacing: 2px;
+   }
+
+
+
+   /* ---------- PINK MARKER SECTION ---------- */
+
+   #pink-marker-break {
+      font-size: 36px;
+      letter-spacing: 3px;
+      line-height: 1;
+   }
+
+
+
+   /* ---------- PINK DIVISION ---------- */
+
+   .pink-division h2 {
+      font-size: 20px;
+      letter-spacing: 1px;
+   }
+
+
+   /* ---------- RSVP SECTION ---------- */
+
+   .rsvp h3 {
+      font-size: 20px;
+      line-height: 1.2;
+   }
+
+   .rsvp-items p {
+      font-size: 16px;
+      letter-spacing: 1px;
+      line-height: 1.3;
+   }
+
+   .bottom-button {
+      font-size: 20px;
+      letter-spacing: 2px;
+   }
+
+
+   /* ---------- FOOTER ---------- */
+
+   .footer h4 {
+      font-size: 18px;
+   }
+
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+/*TABLETS AND SMALLER SCREENS */
+@media (min-width: 768px) and (max-width: 1023px) {
+
+   /* ---------------- TWO PICTURES ---------------- */
+
+.two-pictures {
+   display: flex;
+   padding-top: 15px;
+}
+
+
+/* Both pictures */
+.two-pictures img {
+   width: 50%;
+   height: 350px;
+   object-fit: cover;
+}
+
+
+
+/* ------------- PINK MARKER SECTION - TABLET ----------------- */
+
+.pink-marker-section {
+   height: 300px;
+   margin-top: 30px;
+   margin-bottom: 30px;
+   padding: 0 30px;
+}
+
+
+/* Decorative plant */
+
+#middle-plant {
+   width: 35%;
+   height: auto;
+   left: 0;
+   margin-bottom: 0;
+}
+
+
+/* Container for marker + text */
+
+.marker-container {
+   width: 50%;
+   margin-right: 0;
+}
+
+
+/* Text over the pink marker */
+
+#pink-marker-break {
+   font-size: 32px;
+   letter-spacing: 3px;
+}
+
+
+
+
+
+
+/* ----------- WHAT TO BRING - TABLET --------------- */
+
+.bring-section {
+   display: flex;
+   align-items: flex-start;
+   height: auto;
+   padding: 10px;
+   gap: 10px;
+}
+
+
+/* What to Bring card */
+
+.what-to-bring {
+   width: 50%;
+   height: 350px;
+   margin: 0;
+   padding: 20px;
+}
+
+
+
+/* "WHAT TO BRING" title */
+
+.what-to-bring h2 {
+   font-size: 28px;
+   letter-spacing: 3px;
+   margin-bottom: 20px;
+}
+
+
+/* Croissant image */
+
+.what-to-bring img {
+   width: 90px;
+   height: auto;
+   margin-bottom: 15px;
+}
+
+
+/* "ONE PASTRY TO SHARE" */
+
+.what-to-bring h3 {
+   font-size: 22px;
+   letter-spacing: 1px;
+   margin-bottom: 10px;
+}
+
+
+/* Description */
+
+.what-to-bring p {
+   font-size: 17px;
+   letter-spacing: 1px;
+   line-height: 1.2;
+}
+
+
+/* Picnic image */
+
+.setup-img {
+   width: 50%;
+   height: 350px;
+   object-fit: cover;
+   object-position: center;
+}
+
+
+/* ====================== PICTURES FEED - MOBILE ====================== */
+
+.pictures-feed {
+   width: 100%;
+   display: flex;
+   flex-direction: row;
+   gap: 6px;
+}
+
+
+
+
+
+
+    /* ============= TYPOGRAPHY FOR OTHER PARTS ================ */
+    /* --------------- NAVIGATION --------------- */
+
+   nav {
+      font-size: 16px;
+      padding-left: 25px;
+      padding-right: 25px;
+   }
+
+   nav h2 {
+      font-size: 22px;
+   }
+
+   ul li {
+      padding: 7px;
+      margin-left: 10px;
+   }
+
+   /* --------------- INTRO SECTION --------------- */
+
+   /* "A WOMEN ONLY GATHERING" */
+
+   .intro-content h3 {
+      font-size: 22px;
+      letter-spacing: 2px;
+      margin-bottom: 20px;
+   }
+
+   /* "THE" */
+
+   #title h2 {
+      font-size: 36px;
+      letter-spacing: 3px;
+   }
+
+   /* "PASTRY PICNIC" */
+
+   #title h1 {
+      font-size: 48px;
+      letter-spacing: 3px;
+      line-height: 1.1;
+   }
+
+   /* "A sweet afternoon of pastries..." */
+
+   .intro-content p {
+      font-size: 18px;
+      letter-spacing: 2px;
+      margin-bottom: 20px;
+   }
+
+   /* RSVP button */
+
+   .header-button {
+      font-size: 26px;
+      letter-spacing: 2px;
+      padding: 12px 28px;
+   }
+
+   /* --------------- WHAT TO EXPECT --------------- */
+
+   .expect-section h2 {
+      font-size: 36px;
+      letter-spacing: 2px;
+   }
+
+   .expect-items h3 {
+      font-size: 25px;
+   }
+
+   .expect-items p {
+      font-size: 17px;
+      letter-spacing: 1px;
+   }
+
+   /* --------------- PINK MARKER SECTION --------------- */
+
+   #pink-marker-break {
+      font-size: 42px;
+      letter-spacing: 4px;
+   }
+
+   /* --------------- EVENT DETAILS --------------- */
+
+   .details-section > h2 {
+      font-size: 36px;
+      letter-spacing: 2px;
+   }
+
+   .details-items h3 {
+      font-size: 22px;
+   }
+
+   .details-items p {
+      font-size: 17px;
+      letter-spacing: 1px;
+   }
+
+
+   /* --------------- PINK DIVISION --------------- */
+
+   .pink-division h2 {
+      font-size: 24px;
+   }
+
+   /* --------------- RSVP SECTION --------------- */
+
+   .rsvp h3 {
+      font-size: 20px;
+   }
+
+   .rsvp-items p {
+      font-size: 16px;
+      letter-spacing: 1px;
+   }
+
+   .bottom-button {
+      font-size: 22px;
+      letter-spacing: 2px;
+      padding: 12px 28px;
+   }
+
+   /* --------------- FOOTER --------------- */
+
+   .footer h4 {
+      font-size: 18px;
+   }
+
+}
+
+
+
+
+
+
